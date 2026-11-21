@@ -1,0 +1,5 @@
+# robots.txt — Dragon Stone (Google Search Console)
+User-agent: *
+Allow: /
+
+Sitemap: https://lasterloow.github.io/DRAGON-STONE/sitemap.xml
