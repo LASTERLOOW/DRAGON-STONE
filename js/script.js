@@ -8,25 +8,25 @@
 
     // PRODUCTOS (imágenes WebP optimizadas para Google PageSpeed Insights)
     const PRODUCTS = [
-        { id: 1, name: "Figura Guerrero Dorado 25cm", category: "figuras", price: 189, image: "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "NUEVO", description: "Figura coleccionable de edición especial." },
+        { id: 1, name: "Figura Guerrero Dorado", category: "figuras", price: 189, image: "https://m.media-amazon.com/images/I/81-jr3L2qXL.jpg", tag: "NUEVO", description: "Figura coleccionable de edición especial." },
 
-        { id: 2, name: "Display de sobres (36 u.)", category: "cartas", price: 420, image: "https://images.unsplash.com/photo-1606503153255-59d8b8b821b5?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "TOP VENTAS", description: "Display sellado para ampliar tu colección." },
+        { id: 2, name: "Trandformers Devastador", category: "cartas", price: 420, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0idbmbMcIFwuy5JpQ7anM_9EFgZ14Y29XsUOLHP-KuspOBvPDg-op-DI&s=10", tag: "TOP VENTAS", description: "Display sellado para ampliar tu colección." },
 
-        { id: 3, name: "Fundas premium x100", category: "accesorios", price: 35, image: "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "", description: "Fundas protectoras para cartas." },
+        { id: 3, name: "paquete de cartas Yu-gi-oh", category: "accesorios", price: 35, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbB9xDCZ9LG0Tx204hhbn1vDerogvtVNcGBju4k-kGHw&s=10", tag: "", description: "Fundas protectoras para cartas." },
 
-        { id: 4, name: "Combo iniciador: mazo + fundas + deck box", category: "premium", price: 159, image: "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "-15%", description: "Todo lo necesario para comenzar a jugar." },
+        { id: 4, name: "Combo iniciador: mazo + fundas + deck box", category: "premium", price: 159, image: "https://www.yugioh-card.com/lat-am/wp-content/uploads/2023/07/2-Player_Starter_550.png", tag: "-15%", description: "Todo lo necesario para comenzar a jugar." },
 
-        { id: 5, name: "Sobre Yu-Gi-Oh! edición especial", category: "cartas", price: 28, image: "https://images.unsplash.com/photo-1606503153255-59d8b8b821b5?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "DUELISTA", description: "Sobre individual de cartas coleccionables." },
+        { id: 5, name: "Sobre Yu-Gi-Oh! edición especial", category: "cartas", price: 28, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT81BhJckpic9SDZEeUL6DZoNSqaBzwlk8QlDLFmKLkCA&s=10", tag: "DUELISTA", description: "Sobre individual de cartas coleccionables." },
 
-        { id: 6, name: "Deck box rígido negro", category: "accesorios", price: 49, image: "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "", description: "Caja resistente para transportar tu deck." },
+        { id: 6, name: "Deck box rígido negro", category: "accesorios", price: 49, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2dKT0YYJxv_ZN01UlMQQva_Q_Mk9MLcQe7XopvZK3yg&s=10", tag: "", description: "Caja resistente para transportar tu deck." },
 
-        { id: 7, name: "Figura de colección edición limitada", category: "figuras", price: 265, image: "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "LIMITADO", description: "Pieza especial para coleccionistas." },
+        { id: 7, name: "Figura de colección edición limitada de goku fase 2", category: "figuras", price: 265, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiwa0zUIux-If2pPz7gaoWdB7OUuSIjD6VSxJWAWmw9clfvquccVEEXmg&s=10", tag: "LIMITADO", description: "Pieza especial para coleccionistas." },
 
-        { id: 8, name: "Pack coleccionista Dragon Stone", category: "premium", price: 299, image: "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "PREMIUM", description: "Selección de productos para regalar o coleccionar." },
+        { id: 8, name: "edición coleccionista para Gears of War: E-Day", category: "premium", price: 299, image: "https://areajugones.sport.es/wp-content/uploads/2026/06/gears-of-war-collectors-edition-005.webp", tag: "PREMIUM", description: "Selección de productos para regalar o coleccionar." },
 
-        { id: 9, name: "Cartas individuales seleccionadas", category: "cartas", price: 65, image: "https://images.unsplash.com/photo-1606503153255-59d8b8b821b5?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "", description: "Cartas individuales para completar tu estrategia." },
+        { id: 9, name: "Cartas individuales seleccionadas", category: "cartas", price: 65, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp3SkBQ0iSrQL7mQkdXgL7qqHF5clibT08TT92fKhT7tB93RHvxkyskdA&s=10", tag: "", description: "Cartas individuales para completar tu estrategia." },
 
-        { id: 10, name: "Tapete de duelo edición arena", category: "accesorios", price: 95, image: "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&fm=webp&w=640&q=80", tag: "NUEVO", description: "Tapete para tus partidas y duelos." }
+        { id: 10, name: "Tapete de duelo edición arena", category: "accesorios", price: 95, image: "https://i.etsystatic.com/54898509/r/il/fee410/6552799485/il_300x300.6552799485_po97.jpg", tag: "NUEVO", description: "Tapete para tus partidas y duelos." }
     ];
 
     const CATEGORY_LABELS = {
